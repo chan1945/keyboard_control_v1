@@ -1,4 +1,4 @@
-# keyboard_control_v1_repo
+# keyboard_control_v1
 
 ROS 2 package for PX4 keyboard teleoperation.
 
@@ -6,21 +6,6 @@ ROS 2 package for PX4 keyboard teleoperation.
 
 - `keyboard_control_v1`
 
-## Layout
-
-```text
-keyboard_control_v1_repo/
-  src/
-    keyboard_control_v1/
-```
-
-## Build
-
-```bash
-cd keyboard_control_v1_repo
-colcon build
-source install/setup.bash
-```
 
 ## Run
 
